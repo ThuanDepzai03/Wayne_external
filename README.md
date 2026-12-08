@@ -1,3 +1,4 @@
 # Wayne_external
-download here https://github.com/ThuanDepzai03/Wayne_external/releases/download
+download here https://github.com/ThuanDepzai03/Wayne_external/releases/
+
 
